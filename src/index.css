@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* ============================================================
+   DESIGN TOKENS — Hijrah Travel
+   Flat Design System (lihat design.xml)
+   - Font: Outfit (geometric sans-serif)
+   - Warna: putih / gray-900 / blue-500 / emerald-500 / amber-500
+   - TANPA shadow, tanpa blur, tanpa gradien mencolok
+   ============================================================ */
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white font-sans text-gray-900 antialiased;
+}
+
+/* Utility container konsisten: max-w-7xl */
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+/* Focus ring aksesibel tanpa shadow (design system: ring-2 ring-offset-2) */
+@utility focus-flat {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2;
+}
